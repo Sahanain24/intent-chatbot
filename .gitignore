@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+checkpoints/
+*.log
+intent_model/training_args.bin
